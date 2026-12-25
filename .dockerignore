@@ -1,0 +1,11 @@
+.git
+.vscode
+node_modules
+dist
+e2e
+k8s
+scripts
+*.md
+vercel.json
+Dockerfile
+.dockerignore
