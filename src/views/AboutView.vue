@@ -1,49 +1,34 @@
 <template>
-  <div class="about container mx-auto p-8 prose">
-    <h1 class="text-center text-3xl font-bold">About</h1>
+  <div class="about container mx-auto max-w-2xl p-6 sm:p-8">
+    <h1 class="text-3xl font-bold">About</h1>
 
-    <p class="text-center text-lg mt-4">
-      This is a collection of tools that can be used to help with your
-      development workflow.
+    <p class="text-lg mt-4">
+      A small collection of tools for everyday front-end work. Right now that means
+      <router-link to="/gradients" class="link">Gradients</router-link>; more will be added over
+      time.
     </p>
 
-    <p class="text-center text-lg mt-4">
-      This is a work in progress. More tools to come!
-    </p>
+    <h2 class="text-2xl font-bold mt-8">Contribute</h2>
 
-    <h2 class="text-center text-2xl font-bold mt-8">Contribute</h2>
-
-    <p class="text-center text-lg mt-4">
-      This project is open source. Contributions are welcome!
-
-      <br />
+    <p class="text-lg mt-4">
+      This project is open source and contributions are welcome.
       <a
         href="https://github.com/krushndayshmookh/devtools"
         target="_blank"
         rel="noopener noreferrer"
-        class="text-blue-500 hover:underline"
-      >
-        View on GitHub
-      </a>
+        class="link"
+        >View the code on GitHub</a
+      >.
     </p>
 
-    <h2 class="text-center text-2xl font-bold mt-8">About Me</h2>
+    <h2 class="text-2xl font-bold mt-8">About me</h2>
 
-    <p class="text-center text-lg mt-4">
-      My name is Krushn Dayshmookh. I am a software engineer based in Pune,
-      India. I am passionate about building software that is scalable,
-      maintainable, and user-friendly.
-
-      <br />
-
-      <a
-        href="https://dayshmookh.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-blue-500 hover:underline"
-      >
-        Visit my website
-      </a>
+    <p class="text-lg mt-4">
+      My name is Krushn Dayshmookh. I am a software engineer based in Pune, India. I am passionate
+      about building software that is scalable, maintainable, and user-friendly.
+      <a href="https://dayshmookh.com" target="_blank" rel="noopener noreferrer" class="link"
+        >Visit my website</a
+      >.
     </p>
   </div>
 </template>

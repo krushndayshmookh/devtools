@@ -1,8 +1,13 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from '@playwright/test'
 
-// See here how to get started:
-// https://playwright.dev/docs/intro
-test('visits the app root url', async ({ page }) => {
-  await page.goto('/');
-  await expect(page.locator('div.greetings > h1')).toHaveText('You did it!');
+test('home lists the tools', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Small tools for front-end work')
+  await expect(page.getByRole('link', { name: /^Gradients/ }).first()).toBeVisible()
+})
+
+test('a gradient link restores the gradient, direction and format', async ({ page }) => {
+  await page.goto('/gradients?g=sunset&d=to-top&f=tailwind')
+  await expect(page.locator('pre')).toHaveText('bg-[linear-gradient(to_top,#ff5f6d,#ffc371)]')
+  await expect(page.getByRole('radio', { name: 'Sunset' })).toHaveAttribute('aria-checked', 'true')
 })
